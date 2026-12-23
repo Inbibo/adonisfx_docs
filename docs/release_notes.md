@@ -1,7 +1,7 @@
 # Release Notes
 
 ## Version 2.2.0
-2026-09-14
+2026-12-23
 
 ### Core
 
